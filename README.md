@@ -27,7 +27,7 @@ Copy the skill folder into your skills directory:
 
 ```bash
 # global (all projects)
-git clone https://github.com/kana-consultant/css-animation-skill
+git clone https://github.com/arielfikru/css-animation-skill
 mkdir -p ~/.claude/skills/css-animation
 cp css-animation-skill/SKILL.md ~/.claude/skills/css-animation/
 cp -r css-animation-skill/scripts ~/.claude/skills/css-animation/
