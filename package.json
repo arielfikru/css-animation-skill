@@ -1,0 +1,14 @@
+{
+  "name": "css-animation-skill",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Claude Code skill: build pure-CSS, prop-driven React micro-animations (kana-anim style) and verify them by recording a GIF.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "preview": "node scripts/gif-preview.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.61.0"
+  }
+}

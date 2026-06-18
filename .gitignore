@@ -1,0 +1,6 @@
+node_modules/
+*.gif
+*.gif.frames/
+.gifpreview-*/
+.DS_Store
+*.log
